@@ -3,6 +3,10 @@
 ### 🐛 Bug Fixes
 
 - Don't inject propagation comments into query text
+
+### ⚙️ Miscellaneous Tasks
+
+- Release sqlx-datadog version 0.4.3
 ## [0.4.2] - 2026-03-25
 
 ### 🚀 Features
