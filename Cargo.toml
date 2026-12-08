@@ -18,5 +18,5 @@ quote = "1"
 syn = { version = "2", features = ["full"] }
 
 [dev-dependencies]
-sqlx = { version = "0.8", features = ["mysql"] }
+sqlx = { version = "0.9", features = ["mysql"] }
 tracing = "0.1"
